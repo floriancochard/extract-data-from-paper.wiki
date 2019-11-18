@@ -1,7 +1,7 @@
 Processing chain is divided three-fold:
-1. Image processing............**DONE**
-2. Image to text recognition...**DONE**
-3. Text processing.............**ONGOING**
+1. Image processing................... **DONE**
+2. Image to text recognition....... **DONE**
+3. Text processing....................... **ONGOING**
 
 ##### Image processing
 - Detect images to analyze based on Houghlines Probability approach (
