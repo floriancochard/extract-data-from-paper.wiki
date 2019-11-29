@@ -1,9 +1,10 @@
-Processing chain is divided three-fold:
+Processing chain is divided four-fold:
 1. Image processing................... **DONE**
-2. Image to text recognition....... **DONE**
+2. Text recognition................... **DONE**
 3. Text processing....................... **ONGOING**
+4. Data population...................... **ONGOING**
 
-##### Image processing
+#### Image processing
 - Detect images to analyze based on Houghlines Probability approach (
   e.g.: `Page 28 from document 1922 contains 371 lines | 🔧 set to analyze.`
 - Remove table edges, including:
@@ -42,7 +43,7 @@ Processing chain is divided three-fold:
 Both methods give similar results (not published for now). Line segmentation allows to reprocess strings where text recognition fails to capture some characters.
 
 
-#### Image to text recognition
+#### Text recognition
 Different OCR software candidates were considered, including:
 - [X] [Tesseract](https://github.com/tesseract-ocr/): free and open-source OCR engine, offers different segmentation and engine modes, works offline. Tesseract includes a [neural network subsystem](https://github.com/tesseract-ocr/tesseract/wiki/NeuralNetsInTesseract4.00) configured as a textline recognizer. Extensive documentation on tuning Tesseract are available [here](https://github.com/tesseract-ocr/docs), [here](https://medium.com/@vovaprivalov/tesseract-ocr-tips-custom-dictionary-to-improve-ocr-d2b9cd17850b) for custom tips or [there](https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract-4.00) to learn how to train Tesseract on specific characters.
 - [ ] [Google Vision API (Document Text Detection)](https://cloud.google.com/vision/docs/ocr): similar to Tesseract, the Google Cloud environment is a strong added value for production. Google Vision OCR offers a ”document text detection” mode optimized for text recognition on printed documents. It's a paid service, tuning options are limited and it's a black-box software
@@ -88,7 +89,8 @@ For *Method 2 - line segmentation*, if default settings fail to capture characte
     - [ ] format characters (e.g., align legends, include meta information, etc.)
     - [ ] the last 1% or how to get to an (almost) perfect output structure
 
-- [ ] Export metadata and data in tabular format (CSV, JSON):
+#### Data population
+- [ ] Export unstructured and data in tabular format (CSV, JSON):
 - [ ] Celebrate
 
 ![celebrate](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
